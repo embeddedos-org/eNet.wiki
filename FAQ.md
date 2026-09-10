@@ -2,7 +2,7 @@
 
 ## What is `eNet`?
 
-Networking subsystem for the EmbeddedOS platform â€” link technologies, protocols, and discovery.
+Networking subsystem for the EmbeddedOS platform — link technologies, protocols, and discovery.
 
 ## Which branch does this wiki describe?
 

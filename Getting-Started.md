@@ -2,7 +2,7 @@
 
 ## Repository purpose
 
-Networking subsystem for the EmbeddedOS platform â€” link technologies, protocols, and discovery.
+Networking subsystem for the EmbeddedOS platform — link technologies, protocols, and discovery.
 
 ## First steps
 

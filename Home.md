@@ -1,6 +1,6 @@
 # eNet
 
-Networking subsystem for the EmbeddedOS platform â€” link technologies, protocols, and discovery.
+Networking subsystem for the EmbeddedOS platform — link technologies, protocols, and discovery.
 
 This wiki is a maintained navigation layer for [embeddedos-org/eNet](https://github.com/embeddedos-org/eNet). Source files on the `master` default branch remain authoritative for code, commands, policies, and release behavior.
 
